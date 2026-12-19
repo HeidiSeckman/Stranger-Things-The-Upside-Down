@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "stranger-things-the-upside-down:block/rift_ember_block"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "feature": "stranger-things-the-upside-down:crimson_tree",
+  "placement": [
+    { "type": "minecraft:count", "count": 2 },
+    { "type": "minecraft:in_square" },
+    { "type": "minecraft:biome" }
+  ]
+}

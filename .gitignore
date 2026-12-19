@@ -1,0 +1,19 @@
+# Gradle & Build outputs
+.gradle/
+build/
+out/
+
+# Minecraft runtime & world saves
+run/
+*.log
+
+# IDE & OS files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
