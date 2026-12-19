@@ -1,46 +1,60 @@
-# Stranger Things: The Upside Down (Minecraft 1.21.1 Fabric)
+<div align="center">
+  <h1>🌀 Stranger Things: The Upside Down 👁️</h1>
+  <p><strong>A mirrored sky-world, rotating boss hunts, iconic structures, and tearing rifts in Minecraft 1.21.1.</strong></p>
+</div>
 
-Enter a dark, atmospheric, *Stranger Things*–inspired world overhaul for **Minecraft 1.21.1 (Fabric)**. Explore iconic landmarks, survive roaming monsters and Rift Portals, hide from the towering Mind Flayer Colossus, and battle four rotating endgame bosses.
+<hr />
 
----
+<h2>🌌 About the Mod</h2>
+<p>
+  <strong>Stranger Things: The Upside Down</strong> transforms your Overworld into a dark, corrupted wasteland complete with a massive inverted mirror world suspended in the sky above you. Explore landmarks from Hawkins, cross through tearing Rift Portals between the ground and the inverted sky ceiling, and survive timed boss rotations as terrifying threats emerge across the land.
+</p>
 
-## Features
+<h2>⚡ World Generation &amp; Mirrored Sky World</h2>
+<ul>
+  <li><strong>🙃 Inverted Sky-Ceiling Mirror World:</strong> High above the ground (around Y=146+), an upside-down blackstone and basalt crust hangs in the sky with glowing bioluminescent spore pods, upside-down crimson trees, and inverted buildings.</li>
+  <li><strong>🏜️ Drained Waters &amp; Corrupted Crust:</strong> Surface water is drained away, transforming the terrain into dark deepslate, blackstone, and glowing Rift Ember patches.</li>
+  <li><strong>🌀 Rift Portals &amp; Cracks:</strong> Glowing dimensional cracks tear across the terrain and spawn active <strong>Rift Portals</strong> on the ground, on rooftops, and up in the inverted sky world.</li>
+  <li><strong>🌲 Crimson Forests &amp; Giant Ribcages:</strong> Traverse twisted crimson and warped trees draped in weeping vines alongside massive curving bone ribcages on both the ground and sky ceiling.</li>
+</ul>
 
-### 4-Hour Rotating Boss Cycle & Beacon Tracking
-Every **4 real-world hours**, one of four major *Stranger Things* bosses emerges on dry land with a towering **crimson beacon beam** and live HUD countdown timer before despawning to make way for the next:
-1. **Vecna (001)** — Telekinetic pull attacks, grandfather clock chimes, and crimson rift energy.
-2. **Demogorgon** — High-speed lunges and Phase 2 **Demodog** pack summons.
-3. **Meat Flayer** — Heavy-armored melee juggernaut surrounded by crimson spores.
-4. **Demobat Alpha** — Hovering, swooping winged predator with sonic screeches and darkness effects.
+<h2>🏛️ Iconic Structures</h2>
+<ul>
+  <li><strong>🏚️ The Creel House (Ground &amp; Inverted Sky):</strong> A two-story Victorian manor featuring a wrap-around porch, glowing amber windows, a stained-glass rose window, and the Grandfather Clock centerpiece—generated both on the surface and hanging upside-down in the sky.</li>
+  <li><strong>🧪 Hawkins National Laboratory:</strong> A fenced, multi-story concrete compound complete with tinted glass windows, blinking red lab alarm lights, a radio tower, and a mirrored counterpart suspended overhead.</li>
+  <li><strong>🏙️ Metro City &amp; Towers:</strong> Explore ruined city streets lit by Rift Embers, towering skyscrapers wrapped in blackstone vines, and overgrown rooftops.</li>
+</ul>
 
-### The Unstoppable Mind Flayer Colossus
-* A colossal, invulnerable shadow entity roams the world nonstop, shaking the earth with thunderous footsteps.
-* **Stealth Mechanic:** Take shelter indoors or beneath tree canopies when the Colossus approaches—if it spots you under open sky, it strikes with lightning and magic damage.
+<h2>👾 Bosses &amp; Timed Rotations</h2>
+<ul>
+  <li><strong>🕷️ The Mind Flayer Colossus:</strong> A towering shadow colossus that stalks the Overworld near players.</li>
+  <li><strong>⏳ 4-Hour Rotating Boss Hunts:</strong> Every 4 real-time hours, a new major boss emerges on land marked by a towering red beacon beam and server-wide alert:
+    <ul>
+      <li><strong>Vecna (001)</strong></li>
+      <li><strong>Demogorgon</strong></li>
+      <li><strong>Meat Flayer</strong></li>
+      <li><strong>Demobat Alpha</strong></li>
+    </ul>
+  </li>
+</ul>
 
-### World Generation & Iconic Landmarks
-* **Hawkins Lab, Creel House & Metro City:** Custom structures scattered across the world with overgrown green rooftops and rooftop **Rift Portals**.
-* **Rift Cracks & Emissive Blocks:** Glowing `Rift Ember`, `Rift Crust`, `Bioluminescent Spore Pods`, `Lab Alarm Lights`, and `Creel Warm Windows`.
-* **Crimson & Overgrown Flora:** Pulsing crimson trees dripping with weeping vines mixed with lush green trees and moss-covered rooftops.
+<h2>🧱 Custom Blocks</h2>
+<ul>
+  <li>🔥 <strong>Rift Ember Block &amp; Rift Crust Block</strong></li>
+  <li>🍄 <strong>Bioluminescent Spore Pod</strong></li>
+  <li>🚨 <strong>Lab Alarm Light</strong></li>
+  <li>🕯️ <strong>Creel Warm Window</strong></li>
+</ul>
 
----
+<h2>🛠️ Installation &amp; Requirements</h2>
+<ol>
+  <li>Install <strong>Minecraft 1.21.1</strong> with <strong>Fabric Loader</strong> (<code>0.20.1</code> or higher) and <strong>Java 21</strong>.</li>
+  <li>Install the required dependency: <strong>Fabric API</strong>.</li>
+  <li>Drop <code>stranger-things-the-upside-down-1.0.0.jar</code> into your <code>mods</code> folder and launch the game. 🚀</li>
+</ol>
 
-## Requirements
-* **Minecraft:** `1.21.1`
-* **Mod Loader:** [Fabric Loader](https://fabricmc.net)
-* **Dependencies:** [Fabric API](https://modrinth.com)
+<hr />
 
----
-
-## Installation
-1. Install **Fabric Loader** for Minecraft **1.21.1**.
-2. Download **Fabric API** for `1.21.1` and place it in your `.minecraft/mods` folder.
-3. Drop `stranger-things-the-upside-down-1.0.0.jar` into your `.minecraft/mods` folder.
-4. Launch the game and enter the Upside Down.
-
----
-
-## Building from Source
-```bash
-./gradlew build
-```
-The compiled `.jar` will be output to `build/libs/`.
+<div align="center">
+  <p><strong>💬 Found a bug or survived a 4-hour boss rotation? Open an issue or leave feedback!</strong></p>
+</div>
